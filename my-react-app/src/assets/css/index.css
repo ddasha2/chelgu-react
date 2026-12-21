@@ -1,0 +1,26 @@
+@font-face {
+  font-family: 'Nunito';
+  src: url('../fonts/Edu_VIC_WA_NT_Hand,Nunito,Poppins,Quicksand,Work_Sans/Nunito/Nunito-Italic-VariableFont_wght.ttf');
+  font-style: normal;
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: 'Nunito';
+  src: url('../fonts/Edu_VIC_WA_NT_Hand,Nunito,Poppins,Quicksand,Work_Sans/Nunito/Nunito-VariableFont_wght.ttf');
+  font-style: normal;
+  font-weight: 400;
+}
+
+body {
+  font-family: 'Nunito';
+}
+
+::placeholder {
+  font-family: 'Nunito';
+  color: #999;
+}
+
+input, textarea, button, select {
+  font-family: 'Nunito';
+}
